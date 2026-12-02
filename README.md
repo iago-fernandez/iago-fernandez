@@ -1,67 +1,66 @@
 # Iago Fernández
 
-**BSc in Mathematics** and **BSc in Computer Engineering**  
+**BSc in Computer Engineering and BSc in Mathematics**  
 Santiago de Compostela / Vigo, Spain  
 
-[Website](https://iagofernandez.dev) · [LinkedIn](https://linkedin.com/in/iago-fernandez-perlo/) · [Curriculum Vitae](assets/%5BEN%5D%20CV_Iago_Fernandez.pdf) · [Contact](https://iagofernandez.dev/contact)
+[Website](https://iagofernandez.dev) · [LinkedIn](https://linkedin.com/in/iago-fernandez-perlo/) · [Curriculum Vitae](assets/Iago_Fernandez_CV_EN.pdf) · [Contact](https://iagofernandez.dev/contact)
 
 ---
 
 ### Overview
 
-Software engineer and researcher working in systems programming and applied mathematics. My work centers on high-performance computing, numerical optimization, and low-level software design in C and C++, where latency, memory hierarchy, and algorithmic efficiency are primary constraints.
+Software engineer and researcher focused on low-level systems engineering (C, C++, Rust), mathematical optimization, and high-performance computing (HPC). My work centers on memory hierarchy, concurrency, and translating mathematical methods into reliable, cache-efficient software.
 
-Currently working as a Software Engineering Intern and Researcher at [RAPOSa](https://raposa.cesga.es) (CITMAga), focusing on solver integrations, algebraic reformulations, and high-performance software for polynomial global optimization. In parallel, I am completing my bachelor's theses in Mathematics and Computer Engineering at Universidade de Santiago de Compostela, while deepening my understanding of computer systems architecture and hardware-level performance.
+Currently working as a Software Engineering Intern and Researcher at [RAPOSa](https://raposa.usc.es/) (CITMAga), developing native C++ solver interfaces, conic input pipelines, and parallel branch-and-bound code benchmarked on the CESGA supercomputer. Previously completed a software engineering internship at [Technica Engineering Spain](https://technica-engineering.de/) working on streaming Python MCP services, automotive network protocol evaluation, and CI/CD security checks.
 
-My focus is on domains requiring mathematical rigor and systems efficiency, including High-Frequency Trading (HFT), high-performance computing (HPC), and low-level infrastructure.
+I am finishing both degrees at Universidade de Santiago de Compostela, targeting engineering roles where low-level computing and a strong mathematical foundation reinforce each other.
 
 ---
 
 ### Technical Competencies
 
-* **Primary Languages:** C, C++ (C++17/C++20). Supporting languages: Rust, Python.
-* **Low-Level and Systems:** Linux system calls, POSIX concurrency, `epoll` event loops, non-blocking I/O, cache hierarchy optimization (L1/L2 locality and contiguous layout), atomics, lock-free data structures, zero-copy memory buffers.
-* **Mathematical Foundations:**
-  * *Optimization and Solvers:* Linear Programming (LP / Simplex), Convex Optimization, Non-linear Programming (NLP), Second-Order Cone Programming (SOCP), Semidefinite Programming (SDP), Reformulation-Linearization Technique (RLT), mixed-integer non-linear programming (MINLP), branch-and-bound search trees.
-  * *Pure and Applied Mathematics:* Numerical linear algebra, abstract algebra, differential equations, topology, complex analysis, probability and statistics, discrete mathematics.
-* **Infrastructure and Tooling:** Linux (bare-metal Arch / Debian), CMake, Make, Ninja, Cargo, Docker, WireGuard, Git, GitLab CI/CD, GDB, Valgrind, Pyomo.
-* **Languages:** English (Full professional proficiency / C1 fluent), Spanish (Native), Galician (Native).
+* **Primary Languages:** C++ (17/20), C, Rust, Python.
+* **Low-Level and Systems:** POSIX APIs, Linux `epoll` asynchronous I/O, multithreaded concurrency, lock-free data structures, L1/L2 cache locality, bitwise manipulation.
+* **Mathematics and Optimization:** Non-linear solvers (NLP), conic and semidefinite optimization (SOCP, SDP), Reformulation-Linearization Technique (RLT), branch-and-bound search trees, numerical linear algebra.
+* **Infrastructure and Tooling:** Linux (Arch, Debian), CMake, Make, Ninja, Cargo, GDB, Valgrind, Docker, WireGuard, Nginx, PostgreSQL, Git, GitLab CI/CD, Pyomo, PyPI.
+* **Spoken Languages:** Spanish (Native), Galician (Native), English (Full professional proficiency / C1).
 
 ---
 
 ### Selected Projects
 
-| Project | Stack | Key Engineering Highlights |
+| Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| **[async-network-engine](https://github.com/iago-fernandez/async-network-engine)** | C, Linux Kernel, epoll | Asynchronous TCP network engine built directly on Linux `epoll` with edge-triggered event notifications. Implements non-blocking sockets, zero-copy lock-free ring buffers, and disabled Nagle's algorithm (`TCP_NODELAY`) for predictable microsecond-level tail latency. |
-| **[pyomo-conic](https://github.com/iago-fernandez/pyomo-conic)** | Python, Optimization, PyPI | Conic optimization extension published on [PyPI](https://pypi.org/project/pyomo-conic/). Bridges `pyomo.environ` with native Second-Order Cone and Semidefinite solvers (Clarabel, Mosek), exporting mathematical formulations to CBF and AMPL for AC Optimal Power Flow (AC-OPF) research. |
-| **[3d-game-of-life](https://github.com/iago-fernandez/3d-game-of-life)** | C++17, OpenGL 3.3 | Cellular automata simulation on a 3D toroidal manifold ($T^2$). Parallelized state updates across CPU threads with a contiguous, cache-aligned memory layout to maximize L1/L2 cache line utilization and eliminate cache thrashing. |
-| **[home-library-api](https://github.com/iago-fernandez/home-library-api)** | Rust, Axum, PostgreSQL | Production-grade backend engineered around compile-time type safety and concurrency. Uses SQLx for compile-time verified database queries, connection pooling, and structured domain-driven error handling. |
-| **[dfa-visualizer](https://github.com/iago-fernandez/dfa-visualizer)** | Algorithms, Graphviz | Formal automata compiler and graph layout engine mapping regular grammars to Deterministic Finite Automata with runtime state validation. |
-| **[homelab](https://github.com/iago-fernandez/homelab)** | Linux, Docker, WireGuard | Self-hosted bare-metal infrastructure operating 24/7. Configured with a Zero-Trust WireGuard tunnel, reverse-proxy network isolation, and declarative container management. |
+| **[pyomo-conic](https://github.com/iago-fernandez/pyomo-conic)** | Python, Pyomo, PyPI | Open-source package published on [PyPI](https://pypi.org/project/pyomo-conic/) extending `pyomo.environ` with SOCP and SDP constraint primitives and synchronized CBF and AMPL export for solvers such as Clarabel, MOSEK, and RAPOSa. |
+| **[async-network-engine](https://github.com/iago-fernandez/async-network-engine)** | C, Linux, epoll | Asynchronous TCP server built on the POSIX Reactor pattern using edge-triggered `epoll`, a custom binary protocol, a dynamic worker thread pool, `TCP_NODELAY`, and stack-based small buffer optimization. |
+| **[3d-game-of-life](https://github.com/iago-fernandez/3d-game-of-life)** | C++17, OpenGL 3.3 | 2D and 3D cellular automata simulation on a toroidal manifold (`T^2`) using modern C++17 RAII, cache-contiguous memory layouts, `GL_R8` textures, and an ImGui control interface. |
+| **[home-library-api](https://github.com/iago-fernandez/home-library-api)** / **[app](https://github.com/iago-fernandez/home-library-app)** | Rust, Axum, PostgreSQL, SvelteKit | Self-hosted library platform pairing an asynchronous Tokio/Axum/SQLx backend (compile-time verified SQL, Argon2id/JWT auth, CSV/XML/PDF export) with a static SvelteKit PWA client. |
+| **[homelab](https://github.com/iago-fernandez/homelab)** | Linux, Docker, WireGuard | Self-hosted bare-metal Linux server running 24/7 behind a VPN-only WireGuard perimeter, with isolated Docker networks, Nginx reverse proxying, and NUT UPS power management. |
+
+Additional repositories, including [portfolio-website](https://github.com/iago-fernandez/portfolio-website) and [dfa-visualizer](https://github.com/iago-fernandez/dfa-visualizer), are listed in the [repositories tab](https://github.com/iago-fernandez?tab=repositories).
 
 ---
 
 ### Experience
 
-* **Software Engineering Intern / Researcher** at [RAPOSa](https://raposa.cesga.es) (CITMAga) (Oct 2025 - Present)  
-  Transitioned solver communication (IPOPT, KNITRO) from file-based I/O to direct in-memory C++ APIs to eliminate disk bottlenecks. Integrated the Clarabel solver via its native C/C++ API for second-order cone (SOCP) and semidefinite (SDP) relaxations. Implemented RLT reformulations and multi-core C++ parallelization of the branch-and-bound tree on the CESGA supercomputer.
-* **Software Engineering Intern** at Technica Engineering Spain (Jun 2026 - Sep 2026)  
-  Engineered a Python Model Context Protocol (MCP) server with HTTP streaming and token authentication, modeled automotive network protocols (SOME/IP, TCP/IP, TLS), and integrated CI/CD security scanning.
+* **Software Engineering Intern / Researcher** at [RAPOSa](https://raposa.usc.es/) (CITMAga) (Oct 2025 - Present)  
+  Migrated the C++ core to direct in-memory APIs for non-linear solvers (IPOPT, KNITRO), cutting local optimization time by around 15%. Integrated the Clarabel conic solver (C++/Rust) natively for SOCP and SDP relaxations, built the conic input and export pipeline (`pyomo-conic` on PyPI) supporting AC-OPF workflows, and parallelized the C++ branch-and-bound tree on the CESGA supercomputer (results presented at IFORS 2026).
+* **Software Engineering Intern** at [Technica Engineering Spain](https://technica-engineering.de/) (Jun 2026 - Sep 2026)  
+  Built a Python MCP server (FastAPI, FastMCP) with HTTP streaming through Nginx and token authentication, modeled automotive network specifications (SOME/IP, TCP/IP, UDP, TLS) with weighted evaluation logic, and integrated automated secret-scanning gates into GitLab CI/CD.
 
 ---
 
 ### Education
 
-* **BSc in Mathematics and BSc in Computer Engineering (Dual Degree)** at Universidade de Santiago de Compostela (2020 - 2027 expected)  
-  Undergraduate theses: *Polynomial Optimization with Semidefinite Constraints* (Mathematics) and *Software Architectures for Global Solvers* (Computer Science).
-* **Erasmus+ Exchange Program** at Uniwersytet Łódzki, Poland (2025 - 2026)  
-  Academic focus on information security, artificial intelligence, and advanced analysis.
+* **BSc in Computer Engineering and BSc in Mathematics** at Universidade de Santiago de Compostela (Sep 2020 - Jun 2027)  
+  Bachelor's theses on conic input pipelines and solver integration for AC-OPF workflows (Mathematics) and multi-core C++ parallelization of a global optimization solver on CESGA (Computer Engineering).
+* **Erasmus+ Exchange Program** at University of Lodz, Poland (Oct 2025 - Jun 2026)  
+  Completed coursework in information security, artificial intelligence, and advanced analysis in an international English-speaking environment.
 
 ---
 
 ### Focus and Next Steps
 
-Currently focused on core solver engineering at RAPOSa and completing undergraduate theses at USC.
+Currently focused on core C++ solver engineering at RAPOSa and completing both undergraduate theses at USC.
 
-Preparing for engineering and research opportunities starting in 2027 upon graduation, with a focus on High-Frequency Trading (HFT), quantitative engineering, high-performance computing, and systems infrastructure.
+Open to software engineering and research roles starting in 2027 that combine low-level systems programming (C, C++, Rust) with a strong mathematical foundation, including systems engineering, high-performance computing, quantitative and algorithmic engineering, scientific software, and core infrastructure.
